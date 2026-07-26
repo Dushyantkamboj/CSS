@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <style>
+        .container{       /*flex box ki sari property container pr lagti hn individual items pr nahi lagti hn*/
+            border: 2px solid red;
+            display: flex;
+            height: 80vh;
+            /* justify-content: center;  justify content:center do items center horizontally */
+            align-items: center;      /* align-items:center do item center vertically*/
+            flex-direction: row; 
+            /* flex-wrap: wrap;    content ko niche bej deta hn agr jyda hora ho       */
+            /* align-content: center;  if more then one line use align-cotent:center */
+            /* flex-flow: row wrap;  flex direction flex-wrap both property  */
+            gap: 10px;
+            /* row-gap: 10px;
+            column-gap: 10px;
+            gap: 40px 10px; */
+        }
+        .item{
+            /* flex-grow: 1; */
+            height: 62px;
+            width: 62px;
+            border: 2px solid black;
+            /* margin: 4px; */
+            background-color: blueviolet;
+        }
+        /* .order-1{
+            order: 1;
+        }
+        .order-2{
+            order: 2;
+        }
+        .order-3{
+            order: 3;
+        } */
+        .item1{
+            /* flex-grow: 22; */
+            /* flex-shrink: 2; abality of a flex item to shink if necessary */
+            align-self: flex-end;
+
+        }
+        .item3{
+            align-self: flex-start;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item item1">1</div>
+            <div class="item">2</div>
+            <div class="item item3">3</div>
+            <div class="item">4</div>
+            <div class="item">4</div>
+            <div class="item">4</div>
+            <div class="item">4</div>
+            <div class="item">4</div>
+            <div class="item">4</div>
+            <div class="item ">5</div>
+        </div>
+    </main>
+</body>
+</html>
